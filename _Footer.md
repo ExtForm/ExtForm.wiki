@@ -1,1 +1,1 @@
-![extform](https://github.com/HURDOO/ExtForm/blob/master/logo.svg)
+![extform](https://github.com/ExtForm/ExtForm/blob/master/logo.svg)
